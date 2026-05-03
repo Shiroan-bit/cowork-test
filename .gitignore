@@ -1,0 +1,36 @@
+# OS-specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temp / Build
+*.tmp
+*.bak
+*.cache
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Secrets (不要把任何含 token / 密碼的檔案推上去)
+.env
+.env.*
+*.pem
+*.key
+secrets.txt
+credentials.json
